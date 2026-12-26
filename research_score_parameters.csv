@@ -1,0 +1,6 @@
+feature,weight,direction
+roe,0.2,higher
+revenue_growth,0.2,higher
+pe,0.2,lower
+annualised_volatility,0.2,lower
+roa,0.2,higher

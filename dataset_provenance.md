@@ -1,0 +1,2 @@
+# Provenance
+35 fictional companies, seven sectors, 175 annual observations, 31,500 simulated weekday price rows. Seed 43026. No actual securities or prices. Earlier LEDGER/VALUORA and STRESS methodologies reused, not their company figures; new universe deliberately separate. FY2021 is hidden generation warm-up, FY2022–26 delivered. Accounting dividends do not enter the synthetic price series. No restatements or acquisitions modelled.
