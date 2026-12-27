@@ -1,5 +1,10 @@
 # ALPHA — Day 43 Equity Research Journal
 
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
+
 Synthetic educational equity research for 35 fictional companies in seven sectors. All amounts in INR crore except per-share prices in INR; raw ratios are decimals. Snapshot 11 Dec 2026. Original 43 financial deliverables are preserved in `reference/`.
 
 ## Windows setup (PowerShell)
